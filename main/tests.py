@@ -23,7 +23,7 @@ class MainViewsTest(TestCase):
         response = self.client.get(reverse('contact'))
         self.assertEqual(response.status_code, 200)
         self.assertTemplateUsed(response, 'main/contact.html')
-        self.assertContains(response, "Kontaktiraj me")
+        self.assertContains(response, "Contact me")
     
     def test_contact_view_post_valid(self):
         """Test contact form with valid data"""
